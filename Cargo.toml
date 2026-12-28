@@ -1,0 +1,27 @@
+[package]
+name = "trush"
+version = "0.0.1" # change with html_root_url in lib.rs
+edition = "2024"
+authors = ["nomissbowling <nomissbowling@yahoo.co.jp>"]
+
+description = "trush"
+keywords = ["trush", "gpg", "gnupg", "git", "github"]
+categories = ["gui", "graphics", "external-ffi-bindings"]
+license = "MIT"
+
+documentation = "https://docs.rs/trush/"
+homepage = "https://crates.io/crates/trush"
+repository = "https://github.com/nomissbowling/trush"
+
+readme = "README.md"
+
+#build = "build.rs"
+
+[lib]
+name = "trush"
+
+[dependencies]
+#utl = { version = "=0.0.1" }
+
+[package.metadata.docs.rs]
+rustc-args = ["--cfg", "docsrs"]
